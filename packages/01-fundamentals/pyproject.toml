@@ -24,3 +24,8 @@ packages = ["src/pylab01"]  # 告诉 hatchling 源码在 src/ 下（src layout �
 testpaths = ["tests"]  # pytest 只在这个目录下找测试文件
 addopts = "-ra"        # -r: 显示摘要, a: 包含所有非通过的用例（failed/skipped/error）
 pythonpath = ["src"]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.0",
+]
